@@ -1,0 +1,38 @@
+# Secrets. Never commit keys.
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+build/
+
+# Agent runs: raw event logs and the repos the agent works on
+runs/
+workdirs/
+
+# Stage 5 state (checkpoints, job queue)
+*.db
+*.sqlite
+*.sqlite3
+
+# Claude Code local settings (the skills in .claude/skills/ stay in git)
+.claude/settings.local.json
+
+# Editor and system files
+.DS_Store
+.idea/
+.vscode/
+
+# Private notes: goals and plans not for the public repo
+private/
