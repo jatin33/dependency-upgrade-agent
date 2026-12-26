@@ -80,7 +80,7 @@ If you draft in another language, that is fine. Write your meaning first. Then w
 - Say how your work is different from the course reference builds. See `docs/prior-art.md`.
 
 ## Where to publish
-- Blog: Hashnode, publication "Jatin's Dev Journal" (TODO: blog URL). Chosen 26 Dec 2026. Drafts are pasted in by hand (the API needs a Pro plan).
+- Blog: Hashnode, publication "Jatin's Dev Journal" (https://jatinpanjwanispeaks.hashnode.dev). Chosen 26 Dec 2026. Drafts are pasted in by hand (the API needs a Pro plan).
 - Twitter: one thread per stage.
 - Publish an intro post first. It lists all the stages. Every later post links to it.
 

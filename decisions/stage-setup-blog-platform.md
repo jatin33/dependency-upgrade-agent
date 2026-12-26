@@ -20,7 +20,7 @@ None. Tooling choice.
 | Dev.to or my own site | TODO: not compared | TODO | No |
 
 ## Chosen
-Hashnode. Publication name: "Jatin's Dev Journal". TODO: blog URL.
+Hashnode. Publication name: "Jatin's Dev Journal". Blog URL: https://jatinpanjwanispeaks.hashnode.dev
 
 ## Why
 A generic name fits my developer journey and building in public, not only this project. Pasting by hand is free and fast for one post at a time.
