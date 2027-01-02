@@ -1,5 +1,7 @@
 # Dependency Upgrade Agent (capstone project)
 
+> **This project has moved.** I now build a folder assistant instead: https://github.com/jatin33/folder-assistant-harness. It uses the same harness parts and is easier to test and demo. This repo stays as a record of the first plan.
+
 An agent that upgrades the packages in a repo, fixes the code that breaks, and opens a pull request (PR).
 
 This is a capstone project. The goal is to learn how an agent harness works by building one. A harness is the system around a language model. It runs the loop, calls tools, manages context, and enforces safety rules.
